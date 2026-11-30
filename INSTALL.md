@@ -1,6 +1,6 @@
 # Установка LEGO Pirates of the Caribbean на Nintendo Switch
 
-[Выпуски](https://github.com/derzhivkurse/lego-pirates-nx/releases) · [Поддержка в Telegram](https://t.me/derzhivkurse_games)
+[Страница выпуска](https://github.com/derzhivkurse/lego-pirates-nx/releases) · [Поддержка в Telegram](https://t.me/derzhivkurse_games)
 
 ## Что понадобится
 

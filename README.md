@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/cover.jpg" alt="LEGO Pirates of the Caribbean for Nintendo Switch" width="70%">
+  <img src="docs/cover.jpg" alt="Обложка LEGO Pirates of the Caribbean" width="70%">
 </p>
 
 <h1 align="center">LEGO Pirates of the Caribbean for Nintendo Switch</h1>
@@ -9,17 +9,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/derzhivkurse/lego-pirates-nx/releases"><img alt="Выпуски" src="https://img.shields.io/badge/Выпуски-E4BC71?style=for-the-badge"></a>
-  <a href="https://t.me/derzhivkurse_games"><img alt="Поддержка в Telegram" src="https://img.shields.io/badge/Поддержка-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a>
+  <a href="https://github.com/derzhivkurse/lego-pirates-nx/releases"><img alt="Выпуски" src="https://img.shields.io/badge/%D0%92%D1%8B%D0%BF%D1%83%D1%81%D0%BA%D0%B8-F5BF37?style=for-the-badge"></a>
+  <a href="https://t.me/derzhivkurse_games"><img alt="Поддержка в Telegram" src="https://img.shields.io/badge/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%BA%D0%B0-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="#о-порте">О порте</a> · <a href="#установка">Установка</a> · <a href="#поддержка">Поддержка</a>
+  <a href="#о-порте">О порте</a> · <a href="#установка">Установка</a> · <a href="#поддержка">Поддержка</a> · <a href="https://github.com/derzhivkurse/lego-pirates-nx/releases">Страница выпуска</a>
 </p>
+
+---
 
 ## О порте
 
-Код PowerPC из версии для Xbox 360 перекомпилирован для ARM64 и работает на Switch нативно. Порт выводит игру и интерфейс в 720p, использует обозначения кнопок Switch и включает русский язык по умолчанию. **LEGO Pirates installer** добавляет плитку игры в меню HOME. Автор сборки — **derzhivkurse**.
+Код PowerPC из версии для Xbox 360 перекомпилирован для ARM64 и работает на Switch нативно. Порт выводит игру и интерфейс в 720p, использует обозначения кнопок Switch и включает русский язык по умолчанию. **LEGO Pirates installer** добавляет плитку игры в меню HOME.
 
 На Switch проверены запуск из HOME, создание и повторное открытие сохранения и прохождение первых сцен Порт-Ройяла. В тяжёлых сценах возможны просадки частоты кадров.
 
@@ -30,7 +32,12 @@
 
 Понадобится Switch с Atmosphère и Homebrew Menu. Для плитки в HOME нужен sys-patch. Подготовьте около 7 ГБ на microSD при копировании файлов с компьютера или около 14 ГБ при установке из ISO на этой же карте. После первого запуска игре потребуется место для кэша.
 
-Пошаговая установка, дерево папок, обновление и поиск журналов описаны в [полной инструкции](INSTALL.md).
+1. Распакуйте ZIP из раздела [Releases](https://github.com/derzhivkurse/lego-pirates-nx/releases) в корень microSD.
+2. Скопируйте с диска `Default.xex`, `GAME.DAT`, `GAME0.DAT`, `GAME1.DAT`, `GAME2.DAT`, `GAME3.DAT` и `GAME4.DAT` в `/switch/lego-pirates-nx/game_root/`.
+3. Откройте **LEGO Pirates installer** в Homebrew Menu в режиме приложения. Нажмите **A** и дождитесь `Ready`.
+4. Запустите **LEGO Pirates of the Caribbean** из HOME. При первом запуске дождитесь компиляции шейдеров на экране с обложкой.
+
+Дерево папок, установка из ISO, обновление и удаление описаны в [полной инструкции](INSTALL.md).
 
 ## Поддержка
 
