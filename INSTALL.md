@@ -1,6 +1,6 @@
 # Установка LEGO Pirates of the Caribbean на Nintendo Switch
 
-[Страница выпуска](https://github.com/derzhivkurse/lego-pirates-nx/releases) · [Поддержка в Telegram](https://t.me/derzhivkurse_games)
+[Скачать ZIP для microSD](https://github.com/derzhivkurse/lego-pirates-nx/releases/download/installer/lego-pirates-nx-sd.zip) · [Страница выпуска](https://github.com/derzhivkurse/lego-pirates-nx/releases/tag/installer) · [Поддержка в Telegram](https://t.me/derzhivkurse_games)
 
 ## Что понадобится
 
@@ -37,7 +37,7 @@ sdmc:/
 
 ## Установка из ISO на microSD
 
-1. Распакуйте ZIP в корень карты. Для импорта образа оставьте папку `/switch/lego-pirates-nx/game_root/` пустой.
+1. Распакуйте ZIP в корень карты. Удалите `PUT_THE_DISC_FILES_HERE.txt` из `/switch/lego-pirates-nx/game_root/`. Для импорта образа папка должна быть пустой.
 2. Скопируйте образ своего диска в корень карты или в `/switch/pirates-installer/`. Для FAT32 разделите образ на части по 2 ГБ с именами `Pirates.iso.00`, `Pirates.iso.01` и далее без пропусков.
 3. Откройте **LEGO Pirates installer** в режиме приложения и нажмите **A**. После `Ready` запустите игру из HOME. После проверки запуска копию ISO можно убрать с microSD.
 
